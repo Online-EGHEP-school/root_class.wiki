@@ -49,7 +49,7 @@ When running any project,  Eclipse needs to know where ROOT’s shared libraries
 This is done by setting environmental variables under:
 ## Go to Preferences → C/C++ → Build → Environment. 
 &nbsp;
-!{width:400px}https://github.com/ahmedqamesh/HEP_School_2020/blob/master/wiki/images/EclipsePreferences.png!
+!{width:400px}https://github.com/Online-EGHEP-school/root_class/blob/master/wiki/images/EclipsePreferences.png!
 &nbsp;
 Then do the following
  - Add *ROOTSYS* variable and its value.
@@ -59,15 +59,15 @@ In my installation it is as follow:<pre><code>LD_LIBRARY_PATH  /home/qamesh/Inst
 ROOTSYS /home/qamesh/Installations/Root/build
 PATH $ROOTSYS/bin</code></pre>
 &nbsp;
-!{width:400px}https://github.com/ahmedqamesh/HEP_School_2020/blob/master/wiki/images/EclipseEnvironment.png!
+!{width:400px}https://github.com/Online-EGHEP-school/root_class/blob/master/wiki/images/EclipseEnvironment.png!
 &nbsp;
 ## Go to PyDeV -> Interpreters -> python interpreter and add the lib path in the *libraries*:
 &nbsp;
-!{width:400px}https://github.com/ahmedqamesh/HEP_School_2020/blob/master/wiki/images/PythonLibraries.png!
+!{width:400px}https://github.com/Online-EGHEP-school/root_class/blob/master/wiki/images/PythonLibraries.png!
 &nbsp;
 ## Go to PyDeV -> Interpreters -> python interpreter and add the *LD_LIBRARY_PATH* & *ROOTSYS* AND *PATH* in the *Environment*
 In my installation it is as follow:<pre><code>ROOTSYS /home/qamesh/Installations/Root/build
 PATH $ROOTSYS/bin
 LD_LIBRARY_PATH  $ROOTSYS/lib</code></pre>&nbsp;
-!{width:400px}https://github.com/ahmedqamesh/HEP_School_2020/blob/master/wiki/images/Pythonenvironment.png!
+!{width:400px}https://github.com/Online-EGHEP-school/root_class/blob/master/wiki/images/Pythonenvironment.png!
 &nbsp;
