@@ -1,0 +1,7 @@
+A program is a list of commands.
+A function=subroutine=method is an encapsulated list of commands
+
+try the following scripts written for you:
+1. in python (test.py)<pre><code>python3 test.py</code></pre>
+2. in C++ (test.cpp)<pre><code>g++ -std=c++11 socket.cpp -o socket
+./socket</code></pre>
